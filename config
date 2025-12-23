@@ -1,0 +1,4 @@
+enable_logging = "true"
+skip_file = "~*|.~*|*.tmp"
+skip_dir = "Tanzen|Fotos Sicherung"
+
